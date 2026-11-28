@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- Theme: dark by default; restore a saved choice before first paint to avoid a flash.
+         Keep the key and colours in sync with src/lib/theme.ts. -->
+    <meta name="theme-color" content="#0b0b0b" />
+    <meta name="color-scheme" content="dark light" />
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'light') {
+          document.documentElement.dataset.theme = 'light'
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f7f4ee')
+        }
+      } catch (e) {}
+    </script>
+
+    <title>Tushar Moonka | Software Developer</title>
+    <meta
+      name="description"
+      content="Tushar Moonka is a Computer Science and Engineering student at BMSIT&M, Bengaluru, and a software and full-stack developer. Explore his projects, including VizShield, along with his skills, experience and contact details."
+    />
+    <meta name="author" content="Tushar Moonka" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- PLACEHOLDER: replace https://YOUR-DOMAIN.example with the deployed URL -->
+    <link rel="canonical" href="https://YOUR-DOMAIN.example/" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Tushar Moonka" />
+    <meta property="og:title" content="Tushar Moonka | Software Developer" />
+    <meta
+      property="og:description"
+      content="Computer Science student, software developer and full-stack developer based in Bengaluru, India."
+    />
+    <meta property="profile:first_name" content="Tushar" />
+    <meta property="profile:last_name" content="Moonka" />
+    <!-- PLACEHOLDER: deployed URL -->
+    <meta property="og:url" content="https://YOUR-DOMAIN.example/" />
+    <!-- PLACEHOLDER: add a 1200×630 image at public/og-image.png and use its absolute URL -->
+    <meta property="og:image" content="https://YOUR-DOMAIN.example/og-image.png" />
+    <meta property="og:image:alt" content="Tushar Moonka — Software Developer" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tushar Moonka | Software Developer" />
+    <meta
+      name="twitter:description"
+      content="Computer Science student, software developer and full-stack developer based in Bengaluru, India."
+    />
+    <!-- PLACEHOLDER: same image as og:image -->
+    <meta name="twitter:image" content="https://YOUR-DOMAIN.example/og-image.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
